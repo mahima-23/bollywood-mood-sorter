@@ -11,7 +11,7 @@ This project tests different prompts on 30 songs and scores them automatically.
 |---|---|
 | A_basic | 29/30 |
 | B_detailed | 26/30 |
-| C_fixed | ?/30 |
+| C_fixed | 29/30 |
 
 ## What I learned
 - Adding more detail to a prompt made it worse, not better.
