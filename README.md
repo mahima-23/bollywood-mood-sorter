@@ -1,5 +1,7 @@
 # 🎬 Bollywood Mood Sorter
 
+**[Live demo](https://bollywood-mood-sorter.streamlit.app)**
+
 Which prompt is best at sorting Bollywood songs into chill, hype or sad?
 This project tests different prompts on 30 songs and scores them automatically.
 
